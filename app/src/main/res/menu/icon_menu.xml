@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/help"
+        android:icon="@drawable/ic_baseline_help_24"
+        android:title="Help"/>
+    <item android:id="@+id/rateUS"
+        android:icon="@drawable/rate"
+        android:title="Rate Us"/>
+
+    <item android:id="@+id/share"
+        android:icon="@drawable/ic_baseline_share_24"
+        android:title="Share"/>
+
+    <item android:id="@+id/privacy_policy"
+        android:icon="@drawable/privacy"
+        android:title="Privacy Policy"/>
+
+</menu>

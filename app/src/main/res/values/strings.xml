@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Funny Pranks</string>
+        <string name="admob_app_id"></string>
+    <string name="intertisial"></string>
+
+<!--    test ads-->
+<!--    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_banner_id">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="intertisial">ca-app-pub-3940256099942544/1033173712</string>-->
+    <string name="texthelp">1: To use animal and broken screen prank you should allow permission .\n2: You can stop animal and broken screen prank on start app again it will stop the prank.</string>
+</resources>
